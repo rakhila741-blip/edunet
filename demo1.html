@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" placeholder="enter fav number" id="usernumber">
+    <input type="button" value="submit" onclick="table()">
+    <p id="userresults"></p>
+
+    <script>
+    function table(){
+        let a = Number(document.getElementById("usernumber").value);
+        let format = "";
+
+        for(let i=1;i<=10;i++){
+            format += (a+" x " +i+ "=" +(a*i)+"<br>");
+        }
+        document.getElementById("userResults").innerHTML = format;
+    }
+
+    </script>
+</body>
+</html>
+<!-- <script>
+    function table(){
+        let a = Number(document.getElementById("usernumber").value);
+        let format = "";
+
+        for(let i=1;i<=10;i++){
+            format += (a+" x " +i+ "=" +(a*i)+"<br>");
+        }
+        document.getElementById("userResults").innerHTML = format;
+    }
+
+    </script> -->
